@@ -1,0 +1,15 @@
+.env
+.env.*
+.pio/
+.vscode/
+.idea/
+
+frontend/node_modules/
+frontend/dist/
+src/generated_web_assets.h
+
+*.pyc
+__pycache__/
+*.log
+*.tmp
+*.bak
